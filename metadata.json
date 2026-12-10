@@ -13,7 +13,9 @@
   },
   "license": "MIT",
   "resources": {
-    "homepage": "https://quadpcb.com/design-tools"
+    "homepage": "https://quadpcb.com/design-tools",
+    "source": "https://github.com/geatpecElectronics/quadpcb-kicad-plugin",
+    "issues": "https://github.com/geatpecElectronics/quadpcb-kicad-plugin/issues"
   },
   "tags": [
     "fabrication",
@@ -25,7 +27,7 @@
   ],
   "versions": [
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "status": "stable",
       "kicad_version": "9.0"
     }

@@ -30,7 +30,7 @@ import zipfile
 
 import pcbnew
 
-VERSION = "1.0.2"
+VERSION = "1.0.3"
 SITE = os.environ.get("QUADPCB_SITE", "https://quadpcb.com").rstrip("/")
 NM = 1e6
 MPN_FIELDS = ["mpn", "manufacturer part number", "manufacturer_part_number", "mfr part number", "mfr. no", "mfr no",
