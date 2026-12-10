@@ -1,0 +1,33 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "QuadPCB: order PCBs and assembly",
+  "description": "See your board's QuadPCB price and order PCBs or assembly in one click: Gerber, drill, BOM and pick-and-place files sent together.",
+  "description_full": "Adds an Order from QuadPCB button to the PCB editor.\n\nPick a quantity and see the price straight away, with or without assembly. One click exports the Gerber and drill files, and the BOM and pick-and-place files for assembly, uploads them to QuadPCB and opens the quote in your browser with the board size, layer count, quantity and assembly details filled in.\n\nYour board file is not changed: the export runs on a temporary copy, and a copy of the zip is saved in a 'quadpcb' folder next to your board. Use Save zip only to keep the files without uploading.\n\nThis plugin connects to quadpcb.com, a commercial PCB manufacturing and assembly service. The price check sends only the board size, layer count, quantity and part counts; the order files are uploaded only when you click Get instant quote.",
+  "identifier": "com.quadpcb.order",
+  "type": "plugin",
+  "author": {
+    "name": "QuadPCB",
+    "contact": {
+      "web": "https://quadpcb.com"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://quadpcb.com/design-tools"
+  },
+  "tags": [
+    "fabrication",
+    "manufacturing",
+    "gerber",
+    "bom",
+    "assembly",
+    "pcbnew"
+  ],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "status": "stable",
+      "kicad_version": "9.0"
+    }
+  ]
+}
